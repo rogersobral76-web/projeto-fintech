@@ -1,0 +1,338 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071321">
+<title>Vértice | Crédito inteligente</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #071321;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 7%;
+  border-bottom: 1px solid #1b3044;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: #36d6b0;
+}
+
+header a {
+  color: #36d6b0;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.hero {
+  padding: 85px 7% 65px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.tag {
+  color: #36d6b0;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: clamp(36px, 7vw, 58px);
+  line-height: 1.15;
+  margin: 22px 0;
+}
+
+h1 span {
+  color: #36d6b0;
+}
+
+.hero p {
+  color: #a9b8c8;
+  max-width: 540px;
+  font-size: 16px;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 30px;
+  background: #36d6b0;
+  color: #071321;
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.info {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  padding: 20px 7% 60px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.info div {
+  background: #102237;
+  padding: 22px;
+  border: 1px solid #1b344c;
+  border-radius: 12px;
+}
+
+.info strong {
+  display: block;
+  color: #36d6b0;
+  font-size: 19px;
+}
+
+.info small {
+  color: #a9b8c8;
+}
+
+.form-section {
+  background: #0d1d30;
+  padding: 65px 7%;
+}
+
+.form-container {
+  max-width: 580px;
+  margin: auto;
+}
+
+.form-container h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.form-container p {
+  color: #a9b8c8;
+  margin-bottom: 25px;
+}
+
+label {
+  display: block;
+  margin: 16px 0 7px;
+  font-size: 14px;
+}
+
+input, select {
+  width: 100%;
+  padding: 15px;
+  background: #071321;
+  color: white;
+  border: 1px solid #29435d;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+input:focus, select:focus {
+  outline: 2px solid #36d6b0;
+}
+
+.consent {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin: 20px 0;
+  color: #a9b8c8;
+  font-size: 12px;
+}
+
+.consent input {
+  width: auto;
+  margin-top: 4px;
+}
+
+button {
+  width: 100%;
+  padding: 17px;
+  background: #36d6b0;
+  color: #071321;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.notice {
+  font-size: 12px;
+  color: #8295a9;
+  margin-top: 18px;
+}
+
+#feedback {
+  margin-top: 15px;
+  color: #36d6b0;
+}
+
+footer {
+  padding: 35px 7%;
+  text-align: center;
+  color: #8295a9;
+  font-size: 12px;
+}
+
+@media(max-width: 600px) {
+  .info {
+    grid-template-columns: 1fr;
+  }
+  .hero {
+    padding-top: 60px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">VÉRTICE<span>.</span></div>
+  <a href="#solicitar">solicitar crédito</a>
+</header>
+
+<section class="hero">
+  <div class="tag">soluções financeiras</div>
+
+  <h1>
+    Seus planos merecem
+    <span>novas possibilidades.</span>
+  </h1>
+
+  <p>
+    Conheça nossa plataforma de solicitação de crédito.
+    Preencha seus dados e manifeste seu interesse em
+    encontrar uma solução financeira adequada.
+  </p>
+
+  <a class="button" href="#solicitar">
+    começar solicitação →
+  </a>
+</section>
+
+<section class="info">
+  <div>
+    <strong>R$ 30 mil</strong>
+    <small>limite pretendido de solicitação</small>
+  </div>
+
+  <div>
+    <strong>100% digital</strong>
+    <small>processo inicial online</small>
+  </div>
+
+  <div>
+    <strong>Segurança</strong>
+    <small>atenção à proteção de dados</small>
+  </div>
+</section>
+
+<section class="form-section" id="solicitar">
+  <div class="form-container">
+
+    <h2>comece sua solicitação</h2>
+
+    <p>
+      Informe seus dados de contato e o valor desejado.
+    </p>
+
+    <form id="leadForm">
+
+      <label for="nome">nome completo</label>
+      <input id="nome" name="nome" type="text"
+      autocomplete="name" required>
+
+      <label for="email">e-mail</label>
+      <input id="email" name="email" type="email"
+      autocomplete="email" required>
+
+      <label for="telefone">whatsapp com ddd</label>
+      <input id="telefone" name="telefone" type="tel"
+      autocomplete="tel" required>
+
+      <label for="valor">valor desejado</label>
+      <select id="valor" name="valor" required>
+        <option value="">selecione um valor</option>
+        <option value="Até R$ 5.000">até R$ 5.000</option>
+        <option value="R$ 5.001 a R$ 10.000">R$ 5.001 a R$ 10.000</option>
+        <option value="R$ 10.001 a R$ 20.000">R$ 10.001 a R$ 20.000</option>
+        <option value="R$ 20.001 a R$ 30.000">R$ 20.001 a R$ 30.000</option>
+      </select>
+
+      <label for="finalidade">finalidade do crédito</label>
+      <select id="finalidade" name="finalidade" required>
+        <option value="">selecione</option>
+        <option value="Organização financeira">organização financeira</option>
+        <option value="Negócio próprio">negócio próprio</option>
+        <option value="Despesas pessoais">despesas pessoais</option>
+        <option value="Outro">outro</option>
+      </select>
+
+      <div class="consent">
+        <input type="checkbox" id="consentimento" required>
+        <label for="consentimento">
+          Autorizo o contato para tratar desta solicitação
+          e declaro que li o aviso de privacidade.
+        </label>
+      </div>
+
+      <button type="submit">
+        enviar solicitação
+      </button>
+
+      <div id="feedback" role="status"></div>
+
+    </form>
+
+    <div class="notice">
+      O envio do formulário não representa aprovação,
+      concessão ou garantia de empréstimo. Qualquer
+      oferta dependerá de análise e das condições da
+      instituição financeira responsável.
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  VÉRTICE © 2026 — todos os direitos reservados.
+  <br><br>
+  Política de privacidade | Termos de uso
+</footer>
+
+<script>
+document.getElementById("leadForm").addEventListener(
+  "submit", function(event) {
+    event.preventDefault();
+
+    document.getElementById("feedback").textContent =
+      "Interface criada! A conexão segura com o servidor ainda será configurada.";
+
+  }
+);
+</script>
+
+</body>
+</html>
